@@ -14,3 +14,9 @@
 ## インスタンスをプロジェクト間で移動する方法
 
 * https://qiita.com/k_myoda/items/e5aeea4e73f436fca87f
+
+## gcloud のコマンドあれこれ
+
+### デフォルトのプロジェクト設定
+
+`gcloud config set project ${project-id}`
