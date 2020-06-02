@@ -5,3 +5,8 @@
 ## 立ち上げる簡単なサンプル
 
 * https://cloud.google.com/functions/docs/tutorials/http#functions-change-directory-python
+
+## プロジェクトの削除方法
+
+* https://qiita.com/sekitaka_1214/items/e11287b78adf3f468d7f
+* 何かサンプル作る時は、プロジェクトごと分けて使うと、プロジェクトごと消滅させられるので楽
