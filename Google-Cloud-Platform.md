@@ -27,6 +27,8 @@
 
 ## API で instance を起動・停止する
 
+### API 利用
+
 * `POST https://compute.googleapis.com/compute/v1/projects/myproject/zones/zone/instances/example-instance/stop`
 * `POST https://compute.googleapis.com/compute/v1/projects/myproject/zones/zone/instances/example-instance/start`
 
@@ -37,6 +39,16 @@
 * example-instance
 
 に相当する部分を書き換えればいい
+
+### python library
+
+```python
+def restartInstance(auth_http, gce_service):
+  request = gce_service.instances().start(project="myproject", zone="zone", instance="example-instance")
+  response = request.execute(auth_http)
+
+      print response
+```
 
 * 情報は、functions なら環境変数に埋めればいいかな？
 
