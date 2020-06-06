@@ -13,7 +13,7 @@
         * ソースコードを push した場所に入れるわけにも入れないと思うので
         * ソースコード側は、 `os.environ.get` とかで取る
 
-# 参考文献
+# 参考
 
 * https://alpacat.hatenablog.com/entry/linebot-gcf
 * https://qiita.com/spre55/items/da2ded18ac4652abb936
