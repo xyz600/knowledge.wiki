@@ -42,3 +42,16 @@
 
 * 参考: https://cloud.google.com/compute/docs/instances/stop-start-instance?hl=ja#api_1
 
+## 認証周りの情報について
+
+* 背景
+    * GCP functions で instance を立ち上げるため、↑の rest API にアクセスすれば良い
+    * GCP functions が適切な認証を受ける必要があって、どの認証を受ければいいかを知りたい
+* 認証を受ける方法のユースケース
+    * https://cloud.google.com/docs/authentication?hl=ja#authentication_strategies
+    * というわけで「GCP 環境内でサービス アカウントに代わって限定公開データにアクセスする → 環境提供のサービス アカウント」が正しそう
+* 注意点
+    * 上の定義によると、簡単に遊ぶ場合を考えるとローカルのテスト方法とデプロイ先のテスト方法が異なる
+* 情報源：下記あたりがよさそう?
+    * https://cloud.google.com/compute/docs/api/prereqs?hl=ja
+    * https://cloud.google.com/compute/docs/access/create-enable-service-accounts-for-instances?hl=ja#api_1
