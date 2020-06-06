@@ -20,3 +20,7 @@
 ### デフォルトのプロジェクト設定
 
 `gcloud config set project ${project-id}`
+
+### function の deploy
+
+`gcloud functions deploy ${function_name} --runtime python37 --trigger-http --allow-unauthenticated`
