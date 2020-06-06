@@ -24,3 +24,21 @@
 ### function の deploy
 
 `gcloud functions deploy ${function_name} --runtime python37 --trigger-http --allow-unauthenticated`
+
+## API で instance を起動・停止する
+
+* `POST https://compute.googleapis.com/compute/v1/projects/myproject/zones/zone/instances/example-instance/stop`
+* `POST https://compute.googleapis.com/compute/v1/projects/myproject/zones/zone/instances/example-instance/start`
+
+を使って、  
+
+* myproject
+* zone
+* example-instance
+
+に相当する部分を書き換えればいい
+
+* 情報は、functions なら環境変数に埋めればいいかな？
+
+* 参考: https://cloud.google.com/compute/docs/instances/stop-start-instance?hl=ja#api_1
+
