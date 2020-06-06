@@ -4,4 +4,4 @@ Welcome to the knowledge wiki!
 
 [アーキテクチャ](アーキテクチャ)
 
-[Google Cloud Platform](Google Cloud Platform)
+[Google Cloud Platform](Google-Cloud-Platform)
