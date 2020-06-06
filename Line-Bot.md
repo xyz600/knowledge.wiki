@@ -1,0 +1,19 @@
+# Line Bot の作り方(GCP functions)
+
+* 基本的な流れ
+    1. line bot 用のアカウントを作る
+    2. GCP Functions に bot のソースコードを deploy する
+    3. できた endpoint を line bot のオプションに登録する
+* gcloud deploy してもいいけど、最初は手で deploy した方がよさそう
+    * どのようなオプションが設定可能かが全然わからんかった
+* 設定したほうが良さそうなもの
+    * requiments.txt 
+        * flask とか line-bot を pip で入れるためには書く必要がある
+    * 環境変数
+        * ソースコードを push した場所に入れるわけにも入れないと思うので
+        * ソースコード側は、 `os.environ.get` とかで取る
+
+# 参考文献
+
+* https://alpacat.hatenablog.com/entry/linebot-gcf
+* https://qiita.com/spre55/items/da2ded18ac4652abb936
