@@ -6,6 +6,7 @@
     3. できた endpoint を line bot のオプションに登録する
 * gcloud functions deploy してもいいけど、最初は手で deploy した方がよさそう
     * どのようなオプションが設定可能かが全然わからんかった
+    * https://cloud.google.com/sdk/gcloud/reference/functions/deploy?hl=ja
 * 設定したほうが良さそうなもの
     * requiments.txt 
         * flask とか line-bot を pip で入れるためには書く必要がある
