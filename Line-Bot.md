@@ -4,7 +4,7 @@
     1. line bot 用のアカウントを作る
     2. GCP Functions に bot のソースコードを deploy する
     3. できた endpoint を line bot のオプションに登録する
-* gcloud deploy してもいいけど、最初は手で deploy した方がよさそう
+* gcloud functions deploy してもいいけど、最初は手で deploy した方がよさそう
     * どのようなオプションが設定可能かが全然わからんかった
 * 設定したほうが良さそうなもの
     * requiments.txt 
