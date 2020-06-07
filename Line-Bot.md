@@ -14,6 +14,11 @@
         * ソースコードを push した場所に入れるわけにも入れないと思うので
         * ソースコード側は、 `os.environ.get` とかで取る
 
+# bot に group へ参加してもらう
+
+* デフォルトだと、group へ招待しても参加してくれない
+* 以下の説明の通り、設定を on にするだけで、呼んだら勝手に参加してくれる
+    * https://developers.line.biz/ja/docs/messaging-api/group-chats/#add-bot-group-room
 # 参考
 
 * https://alpacat.hatenablog.com/entry/linebot-gcf
