@@ -82,3 +82,5 @@ def restartInstance(auth_http, gce_service):
     * ${hosting URL}/webhook みたいなのを line に書かないとダメ
     * `404 not found` になるのと `ngrok` でサーバーを建てると、 `/webhook` でなく `/` にアクセスが来るので気づいた 
 * gcp functions のログは、標準入出力が普通に表示されるので、printf debug が普通にできることがわかった
+* gcp functions ってサーバーレスなのに、なんで express 何だろうなぁと思うなど
+    * 少し考えたけど、 endpoint を発行する手間が省けていいって話なんだろうか
