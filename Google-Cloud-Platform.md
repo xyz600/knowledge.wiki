@@ -67,3 +67,18 @@ def restartInstance(auth_http, gce_service):
 * 情報源：下記あたりがよさそう?
     * https://cloud.google.com/compute/docs/api/prereqs?hl=ja
     * https://cloud.google.com/compute/docs/access/create-enable-service-accounts-for-instances?hl=ja#api_1
+
+# firebase による line bot の作成
+
+基本的には、導入記事を見れば ok
+
+* https://qiita.com/vedokoy/items/e996d7e2d5e8baa93dac とか
+
+## 注意点
+
+* gcp functions だけど、express を使う例が多い
+* 料金形態を Spark から Blaze にしないと、外部リクエストを裁けない
+* `firebase depoly --only functions,hosting` で deploy する時の hosting URL はホストであって endpoint ではない
+    * ${hosting URL}/webhook みたいなのを line に書かないとダメ
+    * `404 not found` になるのと `ngrok` でサーバーを建てると、 `/webhook` でなく `/` にアクセスが来るので気づいた 
+* gcp functions のログは、標準入出力が普通に表示されるので、printf debug が普通にできることがわかった
