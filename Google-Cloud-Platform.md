@@ -104,3 +104,8 @@ def restartInstance(auth_http, gce_service):
 ## firebase の DB をいじりたい
 
 * 適当な登録用の endpoint を立てて、自分でフロントエンドを書いて post すればよさそう
+
+## XmlHttpRequest で、status code が正常なのになぜか 0 が帰ってくる問題
+
+* どうも、ローカルのファイルから開くと status 0 らしい
+    * http://www.366service.com/jp/qa/9f22f32aaa159cc7f6c88f59e12e622e
