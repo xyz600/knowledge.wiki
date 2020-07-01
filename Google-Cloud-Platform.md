@@ -84,3 +84,14 @@ def restartInstance(auth_http, gce_service):
 * gcp functions のログは、標準入出力が普通に表示されるので、printf debug が普通にできることがわかった
 * gcp functions ってサーバーレスなのに、なんで express 何だろうなぁと思うなど
     * 少し考えたけど、 endpoint を発行する手間が省けていいって話なんだろうか
+
+## express を使う意味
+
+* functions って直感的には状態を持たない関数なのに、何で express みたいなものを挟む必要ある？
+    * line-bot-api の middleware を挟めるから
+    * 60秒間次のアクセスがあるか否かを待って、アクセスがある間は同一のプロセスを動かして待ってくれているから
+        * なので、グローバル変素に cache を用意しておくことは意味があるらしい
+
+## 関数を複数ファイルに分割する
+
+* https://www.it-swarm.dev/ja/javascript/%E8%A4%87%E6%95%B0%E3%81%AE%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%8B%E3%82%89%E8%A4%87%E6%95%B0%E3%81%AE%E6%A9%9F%E8%83%BD%E3%82%92%E3%83%87%E3%83%97%E3%83%AD%E3%82%A4%E3%81%99%E3%82%8B%E3%82%88%E3%81%86%E3%81%ABcloud-functions-for-firebase%E3%82%92%E6%A7%8B%E6%88%90%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95%E3%82%92%E6%95%99%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82/830750310/
